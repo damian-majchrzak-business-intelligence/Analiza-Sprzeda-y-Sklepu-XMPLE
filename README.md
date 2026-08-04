@@ -35,7 +35,10 @@ o	Logika obliczeń: Łączny_przychód/Liczba_zamówień.
 5. Strategia Rozwoju i Kierunki Optymalizacji
 
 •	Jakość danych: Wdrożenie procesów oczyszczania danych na etapie ETL (np. obsługa duplikatów i formatów dat) w celu zwiększenia wiarygodności wskaźników.
+
 •	Rozszerzenie zakresu analitycznego: Wprowadzenie danych o kosztach logistycznych w celu obliczania marży netto (Profit Margin).
+
 •	Automatyzacja (Data Pipeline): Konfiguracja automatycznego odświeżania danych (Power BI Gateway) z lokalnego serwera NAS w celu przejścia na tryb czasu rzeczywistego.
+
 •	Analityka zaawansowana: Wdrożenie prognozowania popytu (analiza predykcyjna trendów sprzedaży) oraz segmentacji klientów metodą RFM (Recency, Frequency, Monetary).
 
